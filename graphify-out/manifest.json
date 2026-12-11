@@ -1,0 +1,950 @@
+{
+  ".claude-plugin/marketplace.json": {
+    "mtime": 1796958578.56647,
+    "seen": 1796958607.5969486,
+    "ast_hash": "f120f3443cdd2a7d68c3c3baeee145a9",
+    "semantic_hash": ""
+  },
+  ".cursor-plugin/marketplace.json": {
+    "mtime": 1796958578.56647,
+    "seen": 1796958607.5969567,
+    "ast_hash": "17774151c9f7797045849409123cfa0d",
+    "semantic_hash": ""
+  },
+  ".github/workflows/tag-on-merge.yml": {
+    "mtime": 1796958578.5859637,
+    "seen": 1796958607.5969589,
+    "ast_hash": "e1dd674ea71797b879411891ed1db80f",
+    "semantic_hash": ""
+  },
+  ".github/workflows/tests.yml": {
+    "mtime": 1796958578.586034,
+    "seen": 1796958607.5969605,
+    "ast_hash": "bb4b15adecd745eb85eaf233ade31ef5",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/.claude-plugin/plugin.json": {
+    "mtime": 1796958578.5863628,
+    "seen": 1796958607.5969617,
+    "ast_hash": "225eecb130cc359950be660f642e6311",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/.cursor-plugin/plugin.json": {
+    "mtime": 1796958578.5863628,
+    "seen": 1796958607.5969625,
+    "ast_hash": "7d84078218a72eefba9bd3461408c791",
+    "semantic_hash": ""
+  },
+  "pm-data-analytics/.claude-plugin/plugin.json": {
+    "mtime": 1796958578.5866227,
+    "seen": 1796958607.5969636,
+    "ast_hash": "79aec5581eb9d314234948142e9035f5",
+    "semantic_hash": ""
+  },
+  "pm-data-analytics/.cursor-plugin/plugin.json": {
+    "mtime": 1796958578.5866227,
+    "seen": 1796958607.5969644,
+    "ast_hash": "335cca06b4e7b735e27a2a230dd3530a",
+    "semantic_hash": ""
+  },
+  "pm-execution/.claude-plugin/plugin.json": {
+    "mtime": 1796958578.5873582,
+    "seen": 1796958607.596965,
+    "ast_hash": "278a04407c267d8836c31e7e1c57c6fb",
+    "semantic_hash": ""
+  },
+  "pm-execution/.cursor-plugin/plugin.json": {
+    "mtime": 1796958578.5873582,
+    "seen": 1796958607.5969667,
+    "ast_hash": "9a00938361e97e18bd745a9e2ad797a8",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/.claude-plugin/plugin.json": {
+    "mtime": 1796958578.588539,
+    "seen": 1796958607.5969677,
+    "ast_hash": "d9209fe7639716bab14f25ff6e5d87e0",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/.cursor-plugin/plugin.json": {
+    "mtime": 1796958578.588539,
+    "seen": 1796958607.5969687,
+    "ast_hash": "f0b3021f921f5be7f6264a94e4784d2c",
+    "semantic_hash": ""
+  },
+  "pm-market-research/.claude-plugin/plugin.json": {
+    "mtime": 1796958578.5890007,
+    "seen": 1796958607.5969698,
+    "ast_hash": "5f9b52f60e468b9c27f04b3a4370a7f2",
+    "semantic_hash": ""
+  },
+  "pm-market-research/.cursor-plugin/plugin.json": {
+    "mtime": 1796958578.5890007,
+    "seen": 1796958607.5969708,
+    "ast_hash": "f6de3aecceec4cf07731dbccb2d914cf",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/.claude-plugin/plugin.json": {
+    "mtime": 1796958578.5896432,
+    "seen": 1796958607.5969715,
+    "ast_hash": "f4fbb337d1d2f9fb798a3afb6d9ba84a",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/.cursor-plugin/plugin.json": {
+    "mtime": 1796958578.5896432,
+    "seen": 1796958607.5969725,
+    "ast_hash": "90e6fd854112f23e15d87734d42134d6",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/.claude-plugin/plugin.json": {
+    "mtime": 1796958578.589975,
+    "seen": 1796958607.5969734,
+    "ast_hash": "ebc3853c1ca5ff679c75439e9900cc2d",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/.cursor-plugin/plugin.json": {
+    "mtime": 1796958578.589975,
+    "seen": 1796958607.5969741,
+    "ast_hash": "c6794638636035378e294e9397839210",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/.claude-plugin/plugin.json": {
+    "mtime": 1796958578.5908105,
+    "seen": 1796958607.596975,
+    "ast_hash": "79cffe8bb2674110f3f51fbbfb78cc6e",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/.cursor-plugin/plugin.json": {
+    "mtime": 1796958578.5908105,
+    "seen": 1796958607.5969758,
+    "ast_hash": "bd73dec7ed833e802262c21f2b82973b",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/.claude-plugin/plugin.json": {
+    "mtime": 1796958578.5916212,
+    "seen": 1796958607.5969768,
+    "ast_hash": "fa5444cb30740ace5744b4cdb520df37",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/.cursor-plugin/plugin.json": {
+    "mtime": 1796958578.5916212,
+    "seen": 1796958607.5969775,
+    "ast_hash": "1a8a3cd5596eea9e66b2b9627fa27b78",
+    "semantic_hash": ""
+  },
+  "tests/test_consistency.py": {
+    "mtime": 1796958578.591839,
+    "seen": 1796958607.5969784,
+    "ast_hash": "bd664a6779e41137c8314932bc09d98e",
+    "semantic_hash": ""
+  },
+  "tests/test_validator.py": {
+    "mtime": 1796958578.592167,
+    "seen": 1796958607.5969791,
+    "ast_hash": "0c09ad0961349d104ae99bfee835ec69",
+    "semantic_hash": ""
+  },
+  "validate_plugins.py": {
+    "mtime": 1796958578.592167,
+    "seen": 1796958607.5969803,
+    "ast_hash": "99384040ffa315feeddaaaa64cd1d8ce",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796958578.586034,
+    "seen": 1796958607.5969813,
+    "ast_hash": "9657e26a9b181fd63eac7545d283ec9c",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1796958578.586034,
+    "seen": 1796958607.596982,
+    "ast_hash": "d7f3c3b2ce8462e22e87db71c0a9de92",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1796958578.586034,
+    "seen": 1796958607.5969827,
+    "ast_hash": "45e30b5b57a7f2098ccbe1f1d17cf8d2",
+    "semantic_hash": ""
+  },
+  "CONTRIBUTING.md": {
+    "mtime": 1796958578.586034,
+    "seen": 1796958607.5969837,
+    "ast_hash": "34464afa7153edaf1a0c77691ec0beb4",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796958578.586034,
+    "seen": 1796958607.5969844,
+    "ast_hash": "4658a8aeff424397e5357a7a13e39cad",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/README.md": {
+    "mtime": 1796958578.5863628,
+    "seen": 1796958607.596985,
+    "ast_hash": "4c02d5f60eb40ad211662d9cd134ef15",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/commands/derive-tests.md": {
+    "mtime": 1796958578.5863628,
+    "seen": 1796958607.5969858,
+    "ast_hash": "04a1772ca3294e26d540ffa37d3202ca",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/commands/document-app.md": {
+    "mtime": 1796958578.5864708,
+    "seen": 1796958607.5969868,
+    "ast_hash": "3b6265f46f331153d96325638518cc8a",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/commands/performance-audit-static.md": {
+    "mtime": 1796958578.5864708,
+    "seen": 1796958607.5969877,
+    "ast_hash": "321b7fa814ed30b0b66ac29d719aa19c",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/commands/security-audit-static.md": {
+    "mtime": 1796958578.5864708,
+    "seen": 1796958607.5969884,
+    "ast_hash": "1e0262905d17dc89f80702c295a8123f",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/commands/ship-check.md": {
+    "mtime": 1796958578.5864708,
+    "seen": 1796958607.5969892,
+    "ast_hash": "9f063d8cdbc09be5fb65b7235f1baf17",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/skills/code-review/SKILL.md": {
+    "mtime": 1796958578.5865297,
+    "seen": 1796958607.5969899,
+    "ast_hash": "e9367d30c3567a4ca7cfcdf40b224b33",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/skills/intended-vs-implemented/SKILL.md": {
+    "mtime": 1796958578.5865297,
+    "seen": 1796958607.5969903,
+    "ast_hash": "9382426c08c620cd2c91a8d7e8f7b366",
+    "semantic_hash": ""
+  },
+  "pm-ai-shipping/skills/shipping-artifacts/SKILL.md": {
+    "mtime": 1796958578.5865297,
+    "seen": 1796958607.5969913,
+    "ast_hash": "582d42019e837dabd855edee19661188",
+    "semantic_hash": ""
+  },
+  "pm-data-analytics/README.md": {
+    "mtime": 1796958578.5866227,
+    "seen": 1796958607.5969923,
+    "ast_hash": "ed12dfe9a84d486c34654b9b138deeef",
+    "semantic_hash": ""
+  },
+  "pm-data-analytics/commands/analyze-cohorts.md": {
+    "mtime": 1796958578.5866227,
+    "seen": 1796958607.5969927,
+    "ast_hash": "2e594bdfa26670919c30a749727e0d71",
+    "semantic_hash": ""
+  },
+  "pm-data-analytics/commands/analyze-test.md": {
+    "mtime": 1796958578.5867584,
+    "seen": 1796958607.5969934,
+    "ast_hash": "4b6062a0596cf8a497be63e4fdbfb1a3",
+    "semantic_hash": ""
+  },
+  "pm-data-analytics/commands/write-query.md": {
+    "mtime": 1796958578.5867584,
+    "seen": 1796958607.5969944,
+    "ast_hash": "54cba802a98e18c2bab191d2591e223d",
+    "semantic_hash": ""
+  },
+  "pm-data-analytics/skills/ab-test-analysis/SKILL.md": {
+    "mtime": 1796958578.5868087,
+    "seen": 1796958607.596999,
+    "ast_hash": "c84635f27e0b8453c305290394237f46",
+    "semantic_hash": ""
+  },
+  "pm-data-analytics/skills/cohort-analysis/SKILL.md": {
+    "mtime": 1796958578.5868087,
+    "seen": 1796958607.5969996,
+    "ast_hash": "7ddc07eab810b34c8786cb1086e5f96a",
+    "semantic_hash": ""
+  },
+  "pm-data-analytics/skills/sql-queries/SKILL.md": {
+    "mtime": 1796958578.5868087,
+    "seen": 1796958607.5970004,
+    "ast_hash": "366473a386c48cca971f149ae9bb22d3",
+    "semantic_hash": ""
+  },
+  "pm-execution/README.md": {
+    "mtime": 1796958578.5873582,
+    "seen": 1796958607.597001,
+    "ast_hash": "ce776fc33ea13f795fb402a1d21f749f",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/generate-data.md": {
+    "mtime": 1796958578.5873582,
+    "seen": 1796958607.597002,
+    "ast_hash": "5f85a1faded12ba30028cf024bd3a916",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/meeting-notes.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.597003,
+    "ast_hash": "0923d3799ad146b536909269b66965c6",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/plan-okrs.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.5970037,
+    "ast_hash": "8f56362511ae907cc9ca68359cbb0708",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/pre-mortem.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.5970047,
+    "ast_hash": "3d29f051e7a24e6ba7907bfd671d32db",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/red-team-prd.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.5970056,
+    "ast_hash": "4e2d03519aac0a4e6907f0837c928cf8",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/sprint.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.5970063,
+    "ast_hash": "738be170980aa2c7d4ecef355999f9ca",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/stakeholder-map.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.597007,
+    "ast_hash": "a038385e6b3fb91fac9d070bf8c4a9d6",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/test-scenarios.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.597008,
+    "ast_hash": "46f951b0bc422df28d685ee3225bf928",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/transform-roadmap.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.597009,
+    "ast_hash": "91227488768918013b4bcc3c886d5d29",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/write-prd.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.5970094,
+    "ast_hash": "9a156066bc93e62182597e53579343b8",
+    "semantic_hash": ""
+  },
+  "pm-execution/commands/write-stories.md": {
+    "mtime": 1796958578.5874913,
+    "seen": 1796958607.5970101,
+    "ast_hash": "64458a326ef39762fca196fddc14e812",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/brainstorm-okrs/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970109,
+    "ast_hash": "35db933b44bad103914bed3b229eb437",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/create-prd/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970118,
+    "ast_hash": "44559d0ff2513e8f6dc5640fa2830e01",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/dummy-dataset/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970128,
+    "ast_hash": "78dab3ca4adb4e0522dea0de18692f96",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/job-stories/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970135,
+    "ast_hash": "066492b4cb10f1eb57901326f4decc71",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/live-polls/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.597014,
+    "ast_hash": "b60396b2d1672446267287e3436f3a71",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/live-qa/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970151,
+    "ast_hash": "f389629fa39c2f52b2d265daddfbf421",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/outcome-roadmap/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970159,
+    "ast_hash": "db413e0e3eaa9540aadc6e5bd945d11c",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/pre-mortem/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970166,
+    "ast_hash": "44766c0128e1409e86eb379eef987f9a",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/prioritization-frameworks/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.597017,
+    "ast_hash": "4a495e6ed812216d6864553f48556832",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/release-notes/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970178,
+    "ast_hash": "6ede00ba2325e5dc15ccbdc3af713f7f",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/retro/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.597019,
+    "ast_hash": "c1c6e4d6fa791e9e1901164938a87eba",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/sprint-plan/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970197,
+    "ast_hash": "32f583e050ed3715f80abfb67bf6b07f",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/stakeholder-map/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970206,
+    "ast_hash": "ac271cc47220d42f43193e8f7f4e2efe",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/strategy-red-team/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.597021,
+    "ast_hash": "7b8cef40853a355f56bc6a39aa0441e8",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/summarize-meeting/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970223,
+    "ast_hash": "464a824e9c6cea98688821744292ab15",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/test-scenarios/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.597023,
+    "ast_hash": "171e23848ed38c9d9d9fc27b49ccc08d",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/user-stories/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970235,
+    "ast_hash": "ba66db78ad7edc786980608a54567d20",
+    "semantic_hash": ""
+  },
+  "pm-execution/skills/wwas/SKILL.md": {
+    "mtime": 1796958578.5877783,
+    "seen": 1796958607.5970242,
+    "ast_hash": "d7c51ea338e4a48f629bfe4aa550c062",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/README.md": {
+    "mtime": 1796958578.588539,
+    "seen": 1796958607.597025,
+    "ast_hash": "4aacd081a8763a64ec250317f42b9350",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/commands/battlecard.md": {
+    "mtime": 1796958578.588539,
+    "seen": 1796958607.597026,
+    "ast_hash": "54c9e22a35375ddc18459fc1c3d76ffd",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/commands/growth-strategy.md": {
+    "mtime": 1796958578.5886676,
+    "seen": 1796958607.597027,
+    "ast_hash": "895a99937d8724dc957c6eb78cfe4e92",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/commands/plan-launch.md": {
+    "mtime": 1796958578.5886676,
+    "seen": 1796958607.597028,
+    "ast_hash": "f26e075c9fc1983f3dbec704b909bfbd",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/skills/beachhead-segment/SKILL.md": {
+    "mtime": 1796958578.588732,
+    "seen": 1796958607.597029,
+    "ast_hash": "79381e16b4ef51fda8e8b4f8d2755785",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/skills/competitive-battlecard/SKILL.md": {
+    "mtime": 1796958578.588732,
+    "seen": 1796958607.5970297,
+    "ast_hash": "e7c4e2d01c9d5e2ba00181a55f05cd3b",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/skills/growth-loops/SKILL.md": {
+    "mtime": 1796958578.588732,
+    "seen": 1796958607.5970306,
+    "ast_hash": "b6c1c97f3a603049d9753a526e298e3b",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/skills/gtm-motions/SKILL.md": {
+    "mtime": 1796958578.588732,
+    "seen": 1796958607.5970314,
+    "ast_hash": "6e69f5ceb5636295158099294fb60c86",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/skills/gtm-strategy/SKILL.md": {
+    "mtime": 1796958578.588732,
+    "seen": 1796958607.5970325,
+    "ast_hash": "7229c56be434d9ec852886312b8c22d7",
+    "semantic_hash": ""
+  },
+  "pm-go-to-market/skills/ideal-customer-profile/SKILL.md": {
+    "mtime": 1796958578.588732,
+    "seen": 1796958607.597033,
+    "ast_hash": "813d5814da432cc9d638191bb44103fb",
+    "semantic_hash": ""
+  },
+  "pm-market-research/README.md": {
+    "mtime": 1796958578.5890007,
+    "seen": 1796958607.597035,
+    "ast_hash": "eae56824cd0e5eb36465251331fddef8",
+    "semantic_hash": ""
+  },
+  "pm-market-research/commands/analyze-feedback.md": {
+    "mtime": 1796958578.5890007,
+    "seen": 1796958607.597036,
+    "ast_hash": "026a5660d4c4e7bbc8da6946850e9b15",
+    "semantic_hash": ""
+  },
+  "pm-market-research/commands/competitive-analysis.md": {
+    "mtime": 1796958578.5892055,
+    "seen": 1796958607.5970628,
+    "ast_hash": "d304a22ff5fe432f236bd8e5e2a88d0a",
+    "semantic_hash": ""
+  },
+  "pm-market-research/commands/research-users.md": {
+    "mtime": 1796958578.5892055,
+    "seen": 1796958607.597104,
+    "ast_hash": "34478c80744b98d781b4d9159a38bbe2",
+    "semantic_hash": ""
+  },
+  "pm-market-research/skills/competitor-analysis/SKILL.md": {
+    "mtime": 1796958578.58926,
+    "seen": 1796958607.5971057,
+    "ast_hash": "ada739079e8feb36ef7c08d85312f600",
+    "semantic_hash": ""
+  },
+  "pm-market-research/skills/customer-journey-map/SKILL.md": {
+    "mtime": 1796958578.58926,
+    "seen": 1796958607.597107,
+    "ast_hash": "b2c3fb1d04e754250d3c4b124d49a413",
+    "semantic_hash": ""
+  },
+  "pm-market-research/skills/market-segments/SKILL.md": {
+    "mtime": 1796958578.58926,
+    "seen": 1796958607.5971081,
+    "ast_hash": "e8195138cadbfa91eda39e34d98f0ced",
+    "semantic_hash": ""
+  },
+  "pm-market-research/skills/market-sizing/SKILL.md": {
+    "mtime": 1796958578.58926,
+    "seen": 1796958607.5971093,
+    "ast_hash": "75c5abd58d45b27cc3efebdee2038011",
+    "semantic_hash": ""
+  },
+  "pm-market-research/skills/sentiment-analysis/SKILL.md": {
+    "mtime": 1796958578.58926,
+    "seen": 1796958607.5971103,
+    "ast_hash": "c2f999c9ea0de4b7075af6a6978749f0",
+    "semantic_hash": ""
+  },
+  "pm-market-research/skills/survey-design/SKILL.md": {
+    "mtime": 1796958578.58926,
+    "seen": 1796958607.597111,
+    "ast_hash": "0df2ddb75cf492539ebeabb04ff50afe",
+    "semantic_hash": ""
+  },
+  "pm-market-research/skills/user-personas/SKILL.md": {
+    "mtime": 1796958578.58926,
+    "seen": 1796958607.5971117,
+    "ast_hash": "9b78903ac69e4eb0c5f8032939e8c990",
+    "semantic_hash": ""
+  },
+  "pm-market-research/skills/user-segmentation/SKILL.md": {
+    "mtime": 1796958578.58926,
+    "seen": 1796958607.5971127,
+    "ast_hash": "225d133492a77363cd9aa8b465a933dd",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/README.md": {
+    "mtime": 1796958578.5896432,
+    "seen": 1796958607.5971136,
+    "ast_hash": "78d74cbbd461e4b23e577c79e1601be7",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/commands/market-product.md": {
+    "mtime": 1796958578.5896432,
+    "seen": 1796958607.5971146,
+    "ast_hash": "715e15f345a646f9bf6972eb89a4bfe7",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/commands/north-star.md": {
+    "mtime": 1796958578.5897677,
+    "seen": 1796958607.5971158,
+    "ast_hash": "b7b969848f9ab70f53b8643200704000",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/skills/marketing-ideas/SKILL.md": {
+    "mtime": 1796958578.5897918,
+    "seen": 1796958607.5971165,
+    "ast_hash": "420fdf2a8f2fdfac022033220345fc59",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/skills/north-star-metric/SKILL.md": {
+    "mtime": 1796958578.5897918,
+    "seen": 1796958607.5971172,
+    "ast_hash": "450294edb8d40198ff928d8a26c6bc2d",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/skills/positioning-ideas/SKILL.md": {
+    "mtime": 1796958578.5897918,
+    "seen": 1796958607.597118,
+    "ast_hash": "c534acf9664ef5f3db020b773cdb0f71",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/skills/product-name/SKILL.md": {
+    "mtime": 1796958578.5897918,
+    "seen": 1796958607.5971193,
+    "ast_hash": "9049b8493e4c32245d99d96c4e2893f5",
+    "semantic_hash": ""
+  },
+  "pm-marketing-growth/skills/value-prop-statements/SKILL.md": {
+    "mtime": 1796958578.5897918,
+    "seen": 1796958607.59712,
+    "ast_hash": "0f58e987ee885e2fa0b7c6493c996752",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/README.md": {
+    "mtime": 1796958578.589975,
+    "seen": 1796958607.597121,
+    "ast_hash": "29978e919cd955d1af780c1a5e7fc49a",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/commands/brainstorm.md": {
+    "mtime": 1796958578.589975,
+    "seen": 1796958607.5971217,
+    "ast_hash": "d52a310b3e7c22b8093e95d9ff450555",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/commands/discover.md": {
+    "mtime": 1796958578.5901358,
+    "seen": 1796958607.5971222,
+    "ast_hash": "711f2b1ff2b61b012523da2e0c75be8d",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/commands/interview.md": {
+    "mtime": 1796958578.5901358,
+    "seen": 1796958607.5971236,
+    "ast_hash": "303f255edb23cfe210bf03e6bcb3be8d",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/commands/setup-metrics.md": {
+    "mtime": 1796958578.5901358,
+    "seen": 1796958607.5971246,
+    "ast_hash": "bb402d370038ff479b589b0c4440fb8f",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/commands/triage-requests.md": {
+    "mtime": 1796958578.5901358,
+    "seen": 1796958607.5971255,
+    "ast_hash": "9be943a0198d96c76de59cca38741eaf",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/analyze-feature-requests/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971265,
+    "ast_hash": "9eb86d054636e6eb719e8bdaf2a41b3d",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/brainstorm-experiments-existing/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971274,
+    "ast_hash": "541c36d8592ab70a16469aba33d1ba2d",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/brainstorm-experiments-new/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971284,
+    "ast_hash": "5643c361419bad5cf427c87ef820c755",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/brainstorm-ideas-existing/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971296,
+    "ast_hash": "1080a7518d7e3a0c0d639f9aa6a6e9e3",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/brainstorm-ideas-new/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971305,
+    "ast_hash": "5dbb492c0b788fae6d6e9ada37a927cb",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/identify-assumptions-existing/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971315,
+    "ast_hash": "b027e07cef8bec143cbc6a4b3da42cf4",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/identify-assumptions-new/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.597132,
+    "ast_hash": "d374cb51fb64944113cd511bfe819a63",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/interview-script/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971334,
+    "ast_hash": "215800f4102c1e46a79eef2494e86df8",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/metrics-dashboard/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971346,
+    "ast_hash": "b5fab388fe93d2c54cd394c925f50926",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/opportunity-solution-tree/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971355,
+    "ast_hash": "b107d7cb9b2fe65473937349ed5996d2",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/prioritize-assumptions/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971367,
+    "ast_hash": "07d4c07332e31ee9f4d0e9e359da09f4",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/prioritize-features/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971375,
+    "ast_hash": "8c7dabbaa73270a8388deb68bbdce87e",
+    "semantic_hash": ""
+  },
+  "pm-product-discovery/skills/summarize-interview/SKILL.md": {
+    "mtime": 1796958578.590271,
+    "seen": 1796958607.5971382,
+    "ast_hash": "8c72a7018a75662624f2441f6b815e5e",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/README.md": {
+    "mtime": 1796958578.5908105,
+    "seen": 1796958607.5971391,
+    "ast_hash": "7218b35b758016329361e77709e39fb8",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/commands/business-model.md": {
+    "mtime": 1796958578.5908105,
+    "seen": 1796958607.59714,
+    "ast_hash": "3d8eaab1a76fc6c31d25627b4ab48f53",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/commands/market-scan.md": {
+    "mtime": 1796958578.5909452,
+    "seen": 1796958607.597141,
+    "ast_hash": "138da21ebec5e35d5da2bdb986128559",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/commands/pricing.md": {
+    "mtime": 1796958578.5909452,
+    "seen": 1796958607.5971417,
+    "ast_hash": "8b03039486dbe509b77136e5dd9c150e",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/commands/strategy.md": {
+    "mtime": 1796958578.5909452,
+    "seen": 1796958607.5971425,
+    "ast_hash": "7e6999438bb40bcaf492515e8ec843f9",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/commands/value-proposition.md": {
+    "mtime": 1796958578.5909452,
+    "seen": 1796958607.5971437,
+    "ast_hash": "24add7880ee2835d7237ebfcfa1c5dcc",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/ansoff-matrix/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971444,
+    "ast_hash": "10d20afd2fa5926e6f131514774662b9",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/business-model/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.597145,
+    "ast_hash": "c75a0bf67d36576be5c51569cdb121b9",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/lean-canvas/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971458,
+    "ast_hash": "45877344e2cfc7ab36dbbfd7baa9f5dc",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/monetization-strategy/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.597147,
+    "ast_hash": "e3982e2ccc6dc042543bb7741df0400c",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/pestle-analysis/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971477,
+    "ast_hash": "239d8f241e3fdb68c6d3ebf684b282fe",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/porters-five-forces/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971482,
+    "ast_hash": "bdaf8910d7d047ef9f287ef6937150db",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/pricing-strategy/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971491,
+    "ast_hash": "5a1326efba81b17e6c5a2121f7ab566f",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/product-strategy/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971496,
+    "ast_hash": "c9838cef06791387769c5d9988a3b4ff",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/product-vision/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971506,
+    "ast_hash": "9c8d2e69bb02c97e94075ed1e236658d",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/startup-canvas/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971515,
+    "ast_hash": "d063d01b1698999939eb9b457d274b91",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/swot-analysis/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971522,
+    "ast_hash": "336b57fe58a80a9a01946ed204020853",
+    "semantic_hash": ""
+  },
+  "pm-product-strategy/skills/value-proposition/SKILL.md": {
+    "mtime": 1796958578.5910795,
+    "seen": 1796958607.5971532,
+    "ast_hash": "949ab93d12023cd0febe76a5f933ed6e",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/README.md": {
+    "mtime": 1796958578.5916212,
+    "seen": 1796958607.5971541,
+    "ast_hash": "ec12fbed136d109425165e6164fd3711",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/commands/draft-nda.md": {
+    "mtime": 1796958578.5916212,
+    "seen": 1796958607.5971549,
+    "ast_hash": "cef881888a08df37e5a6441d3637e5ea",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/commands/privacy-policy.md": {
+    "mtime": 1796958578.591745,
+    "seen": 1796958607.5971556,
+    "ast_hash": "a09fe78992fd8b1d3f2e0ffdd3dc64ff",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/commands/proofread.md": {
+    "mtime": 1796958578.591745,
+    "seen": 1796958607.5971565,
+    "ast_hash": "061bf655066fa2fc205da5e4aca628d3",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/commands/review-resume.md": {
+    "mtime": 1796958578.591745,
+    "seen": 1796958607.597157,
+    "ast_hash": "e36c5916ebffe008c1dced97bb64887d",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/commands/tailor-resume.md": {
+    "mtime": 1796958578.591745,
+    "seen": 1796958607.597158,
+    "ast_hash": "d7c32d54bbda1286363510969bc3b175",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/skills/draft-nda/SKILL.md": {
+    "mtime": 1796958578.591839,
+    "seen": 1796958607.5971587,
+    "ast_hash": "6703f64353d98c5e6a35388d4c4d6efc",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/skills/grammar-check/SKILL.md": {
+    "mtime": 1796958578.591839,
+    "seen": 1796958607.5971594,
+    "ast_hash": "1ffc8f44b02ff340711db67bb20dddbc",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/skills/privacy-policy/SKILL.md": {
+    "mtime": 1796958578.591839,
+    "seen": 1796958607.59716,
+    "ast_hash": "db05894636a72ddca2f8288a0f3554b6",
+    "semantic_hash": ""
+  },
+  "pm-toolkit/skills/review-resume/SKILL.md": {
+    "mtime": 1796958578.591839,
+    "seen": 1796958607.597161,
+    "ast_hash": "2d25e985461d03c63933963f914d3eb4",
+    "semantic_hash": ""
+  },
+  ".docs/images/add-marketplace.webp": {
+    "mtime": 1796958578.568302,
+    "seen": 1796958607.597162,
+    "ast_hash": "cfb4031ea148dbd545477655017ece74",
+    "semantic_hash": ""
+  },
+  ".docs/images/examples.png": {
+    "mtime": 1796958578.5687885,
+    "seen": 1796958607.5971627,
+    "ast_hash": "8090aa87baf72163624493001398dae6",
+    "semantic_hash": ""
+  },
+  ".docs/images/plugins.png": {
+    "mtime": 1796958578.5687885,
+    "seen": 1796958607.5971634,
+    "ast_hash": "4a02410bf57e5f38cd29ab053c9e4c38",
+    "semantic_hash": ""
+  },
+  ".docs/images/pm-brain-pm-skills.webp": {
+    "mtime": 1796958578.5687885,
+    "seen": 1796958607.5971644,
+    "ast_hash": "2267b5e57bdbdda61fd81e86038df42e",
+    "semantic_hash": ""
+  },
+  ".docs/images/pm-skills-install.gif": {
+    "mtime": 1796958578.5807886,
+    "seen": 1796958607.597165,
+    "ast_hash": "0c77bddb99f7ed6050f451bd0d947969",
+    "semantic_hash": ""
+  }
+}
